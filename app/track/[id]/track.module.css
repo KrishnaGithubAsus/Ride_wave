@@ -1,0 +1,142 @@
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1.5rem;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-subtle);
+    position: relative;
+    z-index: 40;
+    flex-wrap: wrap;
+}
+
+.back {
+    font-size: 0.8rem;
+    color: var(--text-accent);
+    white-space: nowrap;
+}
+
+.rideInfo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.driver {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.route {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.eta {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    background: var(--bg-glass);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-full);
+    padding: 0.3rem 0.75rem;
+}
+
+.eta strong {
+    color: var(--text-accent);
+}
+
+.error {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    padding: 0.65rem 1.5rem;
+    color: #f87171;
+    font-size: 0.85rem;
+}
+
+.map {
+    flex: 1;
+    min-height: calc(100vh - 200px);
+    z-index: 1;
+}
+
+/* Must import Leaflet CSS */
+:global(.leaflet-container) {
+    background: var(--bg-primary);
+}
+
+.carIcon {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    line-height: 1;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+.driverControls,
+.passengerInfo {
+    padding: 1rem 1.5rem;
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.trackingBadge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: #34d399;
+}
+
+.trackingDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10b981;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.4;
+        transform: scale(1.5);
+    }
+}
+
+.waiting {
+    font-size: 0.875rem;
+    color: var(--text-tertiary);
+}

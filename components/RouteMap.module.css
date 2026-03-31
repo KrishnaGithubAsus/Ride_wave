@@ -1,0 +1,82 @@
+.mapCard {
+    padding: 1.5rem;
+}
+
+.title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-accent);
+    margin-bottom: 0.75rem;
+}
+
+.legend {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.legendFrom {
+    color: #a78bfa;
+    font-weight: 600;
+}
+
+.legendTo {
+    color: #f472b6;
+    font-weight: 600;
+}
+
+.legendLine {
+    color: var(--text-tertiary);
+    letter-spacing: 2px;
+}
+
+.map {
+    width: 100%;
+    height: 320px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border-subtle);
+}
+
+.customIcon {
+    background: none !important;
+    border: none !important;
+}
+
+/* Make Leaflet tiles dark-themed */
+:global(.leaflet-container) {
+    background: var(--bg-tertiary, #111128);
+}
+
+:global(.leaflet-tile-pane) {
+    filter: brightness(0.7) contrast(1.1) saturate(0.8);
+}
+
+:global(.leaflet-control-zoom a) {
+    background: #1a1a3a !important;
+    color: #f1f5f9 !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.routeInfo {
+    display: flex;
+    gap: 0.75rem;
+    padding: 6px 12px;
+    background: rgba(15, 15, 40, 0.85);
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    color: #e2e8f0;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.routeInfo span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}

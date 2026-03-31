@@ -1,0 +1,220 @@
+.page {
+    min-height: 100vh;
+    padding-bottom: 4rem;
+}
+
+.heroBar {
+    background: linear-gradient(135deg, rgba(10, 10, 30, 0.95), rgba(20, 15, 50, 0.95));
+    border-bottom: 1px solid var(--border-subtle);
+    padding: calc(2.5rem + 56px) 0 2.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.heroOrb {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.15), transparent 65%);
+    border-radius: 50%;
+    right: -100px;
+    top: -150px;
+    pointer-events: none;
+}
+
+.heroContent {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.greeting {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 0.35rem;
+}
+
+.profileStats {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.quickActions {
+    display: flex;
+    gap: 1rem;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* SECTION */
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sectionTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.seeAll {
+    font-size: 0.8rem;
+    color: var(--text-accent);
+    transition: color var(--transition-fast);
+}
+
+.seeAll:hover {
+    color: var(--text-primary);
+}
+
+.rideList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.miniRide {
+    display: block;
+    padding: 1rem 1.25rem;
+    text-decoration: none;
+}
+
+.miniRoute {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.miniMeta {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.emptyCard {
+    background: var(--bg-glass);
+    border: 1px dashed var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--text-tertiary);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.emptyCard span {
+    font-size: 1.75rem;
+}
+
+.emptyCard a {
+    color: var(--text-accent);
+}
+
+/* NOTIFS */
+.notifCard {
+    padding: 1.5rem;
+    position: sticky;
+    top: 90px;
+    margin-top: 2rem;
+}
+
+.notifTitle {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.notifEmpty {
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+}
+
+.notifList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.notifItem {
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.notifItem:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.notifItemTitle {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.notifItemBody {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.skeleton {
+    height: 400px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(90deg, var(--bg-tertiary) 25%, rgba(255, 255, 255, 0.03) 50%, var(--bg-tertiary) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .notifCard {
+        position: static;
+    }
+}

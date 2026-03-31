@@ -1,0 +1,77 @@
+.pendingCard {
+    border-left: 3px solid #f59e0b;
+}
+
+.pendingBadge {
+    display: inline-flex;
+    align-items: center;
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    margin-left: 0.75rem;
+    vertical-align: middle;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.passengerRow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+}
+
+.passengerInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.passengerName {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+}
+
+.passengerMeta {
+    display: flex;
+    gap: 0.75rem;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+.deadlineRow {
+    margin-bottom: 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.deadlineOk {
+    color: var(--text-secondary);
+}
+
+.deadlineUrgent {
+    color: #f59e0b;
+}
+
+.deadlineOver {
+    color: #ef4444;
+}
